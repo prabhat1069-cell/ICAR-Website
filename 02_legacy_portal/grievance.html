@@ -1,0 +1,284 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Citizen Grievance Redressal | ICAR – National Mission on High Yielding Seeds</title>
+  <meta name="description" content="Official grievance redressal portal for farmers and citizens to lodge inquiries and complaints regarding seed quality, availability, and authentic certification under ICAR.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/accessibility.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link" data-i18n="skipToMain">Skip to Main Content</a>
+
+  <!-- TOP BAR -->
+  <header class="gov-identity-bar" role="region" aria-label="Government of India Identity and Accessibility Controls">
+    <div class="gov-bar-container">
+      <div class="gov-identity-left">
+        <div class="national-flag-icon" aria-hidden="true"></div>
+        <span class="gov-india-title" data-i18n="govIndia">GOVERNMENT OF INDIA</span>
+        <span aria-hidden="true" style="color: #64748b;">|</span>
+        <span class="gov-dept-name" data-i18n="ministryTitle">MINISTRY OF AGRICULTURE & FARMERS WELFARE</span>
+      </div>
+      <div class="gov-accessibility-tools">
+        <div class="tool-group">
+          <button id="btn-font-decrease" class="tool-btn">A-</button>
+          <button id="btn-font-reset" class="tool-btn">A</button>
+          <button id="btn-font-increase" class="tool-btn">A+</button>
+        </div>
+        <div class="tool-group">
+          <button id="btn-theme-normal" class="tool-btn">Normal</button>
+          <button id="btn-theme-high-contrast" class="tool-btn">High Contrast</button>
+          <button id="btn-theme-dark" class="tool-btn">Dark</button>
+        </div>
+        <button id="btn-dyslexic-toggle" class="tool-btn">Dyslexia Font</button>
+        <button id="btn-speech-toggle" class="tool-btn"><span aria-hidden="true">🔊</span> Voice</button>
+        <button id="btn-language-toggle" class="tool-btn btn-lang" onclick="window.I18N.toggleLanguage()">हिन्दी</button>
+        <a href="admin-portal/login.html" class="tool-btn" style="background: #002244; color: #ffd700; border: 1px solid #ffd700; text-decoration: none; font-weight: bold;" title="Authorized Official CMS Login">🔐 Official Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN HEADER -->
+  <div class="main-header" role="banner">
+    <div class="header-container">
+      <a href="index.html" class="brand-wrapper">
+        <img src="assets/icons/emblem.svg" alt="State Emblem of India" class="brand-emblem-svg" width="50" height="60">
+        <img src="assets/icons/icar-logo.svg" alt="ICAR Logo" class="brand-emblem-svg" width="56" height="56">
+        <div class="brand-titles">
+          <span class="brand-apex" data-i18n="icarTitle">Indian Council of Agricultural Research (ICAR)</span>
+          <h1 class="brand-portal-title" data-i18n="portalTitle">National Mission on High Yielding Seeds</h1>
+          <span class="brand-tagline">Citizen Grievance & Farmer Inquiry Redressal System</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <button id="btn-site-search-open" class="btn-header-search">
+          <span aria-hidden="true">🔍</span> Search Portal
+        </button>
+        <button id="btn-nav-toggle" class="btn-hamburger" aria-expanded="false" aria-controls="main-nav-menu">☰</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="main-navigation" role="navigation" aria-label="Primary Navigation">
+    <div class="nav-container">
+      <ul id="main-nav-menu" class="nav-menu" role="menubar">
+        <li class="nav-item" role="none"><a href="index.html" class="nav-link" role="menuitem" data-i18n="navHome">Home</a></li>
+        <li class="nav-item" role="none"><a href="about.html" class="nav-link" role="menuitem" data-i18n="navAbout">About Mission</a></li>
+        <li class="nav-item" role="none"><a href="varieties.html" class="nav-link" role="menuitem" data-i18n="navVarieties">Variety Database</a></li>
+        <li class="nav-item" role="none"><a href="research.html" class="nav-link" role="menuitem" data-i18n="navResearch">Research & Innovation</a></li>
+        <li class="nav-item" role="none"><a href="documents.html" class="nav-link" role="menuitem" data-i18n="navDocuments">Documents & Circulars</a></li>
+        <li class="nav-item" role="none"><a href="dashboard.html" class="nav-link" role="menuitem" data-i18n="navDashboard">Statistics Dashboard</a></li>
+        <li class="nav-item active" role="none"><a href="grievance.html" class="nav-link" role="menuitem" data-i18n="navGrievance">Citizen Grievance</a></li>
+        <li class="nav-item" role="none"><a href="admin-portal/login.html" class="nav-link" role="menuitem" data-i18n="navAdmin">Admin CMS Portal</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb-bar" role="navigation" aria-label="Breadcrumb">
+    <div class="breadcrumb-container">
+      <ol class="breadcrumb-list">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Citizen Grievance Redressal</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content" class="content-section" role="main">
+    <div class="content-container">
+      <div class="section-header">
+        <h1 class="section-title">Citizen Grievance & Farmer Inquiry Form</h1>
+        <p class="section-subtitle">Lodge complaints or request advisory regarding seed availability, authentic certification tags, and germination standards under ICAR Citizen Charter.</p>
+      </div>
+
+      <div id="grievance-form-container">
+        <!-- Grievance Form Card -->
+        <div class="form-card">
+          <!-- Accessible Error Summary (Hidden by default, shown on validation failure) -->
+          <div id="form-error-summary" class="alert-box alert-danger hidden" tabindex="-1" role="alert" aria-labelledby="error-summary-heading">
+            <h2 id="error-summary-heading" style="font-size: 1.1rem; margin-bottom: 6px;">There was a problem with your submission:</h2>
+            <ul id="error-summary-list" style="margin-left: 20px; font-size: 0.9rem;"></ul>
+          </div>
+
+          <form id="form-grievance" novalidate aria-label="Citizen Grievance Submission Form">
+            <!-- Row 1: Name & Contact -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+              <div class="form-group">
+                <label for="grv-name" class="form-label">
+                  Complainant / Farmer Name (पूरा नाम) <span class="required-indicator" aria-hidden="true">*</span>
+                </label>
+                <input type="text" id="grv-name" class="form-control" placeholder="e.g. Ramesh Kumar" aria-required="true" aria-describedby="err-grv-name">
+                <div id="err-grv-name" class="field-error-msg" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="grv-contact" class="form-label">
+                  Mobile Number or Email (मोबाइल या ईमेल) <span class="required-indicator" aria-hidden="true">*</span>
+                </label>
+                <input type="text" id="grv-contact" class="form-control" placeholder="10-digit mobile or email" aria-required="true" aria-describedby="err-grv-contact">
+                <div id="err-grv-contact" class="field-error-msg" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <!-- Row 2: State & Category -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+              <div class="form-group">
+                <label for="grv-state" class="form-label">
+                  State / Union Territory (राज्य / केंद्रशासित प्रदेश) <span class="required-indicator" aria-hidden="true">*</span>
+                </label>
+                <select id="grv-state" class="form-control" aria-required="true" aria-describedby="err-grv-state">
+                  <option value="">-- Select State / UT --</option>
+                  <option value="Andhra Pradesh">Andhra Pradesh</option>
+                  <option value="Bihar">Bihar</option>
+                  <option value="Delhi">Delhi</option>
+                  <option value="Gujarat">Gujarat</option>
+                  <option value="Haryana">Haryana</option>
+                  <option value="Karnataka">Karnataka</option>
+                  <option value="Madhya Pradesh">Madhya Pradesh</option>
+                  <option value="Maharashtra">Maharashtra</option>
+                  <option value="Odisha">Odisha</option>
+                  <option value="Punjab">Punjab</option>
+                  <option value="Rajasthan">Rajasthan</option>
+                  <option value="Tamil Nadu">Tamil Nadu</option>
+                  <option value="Telangana">Telangana</option>
+                  <option value="Uttar Pradesh">Uttar Pradesh</option>
+                  <option value="West Bengal">West Bengal</option>
+                </select>
+                <div id="err-grv-state" class="field-error-msg" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="grv-category" class="form-label">
+                  Grievance Category (शिकायत श्रेणी) <span class="required-indicator" aria-hidden="true">*</span>
+                </label>
+                <select id="grv-category" class="form-control" aria-required="true" aria-describedby="err-grv-category">
+                  <option value="">-- Select Grievance Category --</option>
+                  <option value="Seed Quality / Germination Failure">Seed Quality / Germination Failure</option>
+                  <option value="Breeder / Foundation Seed Availability">Breeder / Foundation Seed Availability</option>
+                  <option value="Spurious / Counterfeit Seed Reporting">Spurious / Counterfeit Seed Reporting</option>
+                  <option value="Price Discrepancy & Overcharging">Price Discrepancy & Overcharging</option>
+                  <option value="Technical Varietal Package Advisory">Technical Varietal Package Advisory</option>
+                </select>
+                <div id="err-grv-category" class="field-error-msg" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <!-- Row 3: Subject -->
+            <div class="form-group">
+              <label for="grv-subject" class="form-label">
+                Subject of Grievance (विषय) <span class="required-indicator" aria-hidden="true">*</span>
+              </label>
+              <input type="text" id="grv-subject" class="form-control" placeholder="Concise subject of your concern" aria-required="true" aria-describedby="err-grv-subject">
+              <div id="err-grv-subject" class="field-error-msg" aria-live="polite"></div>
+            </div>
+
+            <!-- Row 4: Detailed Description -->
+            <div class="form-group">
+              <label for="grv-description" class="form-label">
+                Detailed Description & Lot Number (विस्तृत विवरण एवं लॉट संख्या यदि उपलब्ध हो) <span class="required-indicator" aria-hidden="true">*</span>
+              </label>
+              <textarea id="grv-description" rows="5" class="form-control" placeholder="Provide complete facts including date of purchase, dealer name, tag number, crop variety, and nature of grievance..." aria-required="true" aria-describedby="err-grv-description"></textarea>
+              <div id="err-grv-description" class="field-error-msg" aria-live="polite"></div>
+            </div>
+
+            <!-- Row 5: Math Anti-Spam Security Challenge -->
+            <div class="form-group">
+              <label for="grv-captcha" class="form-label">
+                <span id="captcha-question">Security Math Challenge: What is 7 + 5?</span> <span class="required-indicator" aria-hidden="true">*</span>
+              </label>
+              <input type="number" id="grv-captcha" class="form-control" style="max-width: 200px;" placeholder="Answer in digits" aria-required="true" aria-describedby="err-grv-captcha">
+              <small class="text-muted">Accessible mathematical challenge to prevent automated spam.</small>
+              <div id="err-grv-captcha" class="field-error-msg" aria-live="polite"></div>
+            </div>
+
+            <!-- Row 6: Consent -->
+            <div class="form-group">
+              <label style="display: flex; align-items: flex-start; gap: 8px; cursor: pointer;">
+                <input type="checkbox" id="grv-privacy-consent" style="margin-top: 4px;">
+                <span style="font-size: 0.85rem;">
+                  I hereby declare that the information provided is true to the best of my knowledge. I agree to the <a href="policies.html#privacy" target="_blank">Privacy Policy</a> and authorize ICAR grievance officers to contact me regarding this submission.
+                </span>
+              </label>
+              <div id="err-grv-privacy-consent" class="field-error-msg" aria-live="polite"></div>
+            </div>
+
+            <!-- Submit Button -->
+            <div style="margin-top: 24px;">
+              <button type="submit" id="btn-submit-grievance" class="btn btn-primary" style="padding: 12px 28px; font-size: 1rem;">
+                Submit Official Grievance (शिकायत दर्ज करें)
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- SEARCH MODAL -->
+  <div id="modal-site-search" class="portal-modal-overlay" role="dialog" aria-modal="true">
+    <div class="portal-modal-card modal-lg">
+      <div class="modal-header">
+        <h3 class="modal-title">Search Portal</h3>
+        <button id="btn-search-close" class="modal-close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <input type="search" id="site-search-input" class="form-control" placeholder="Search...">
+        <div id="site-search-results" class="search-results-container py-3"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="portal-footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About the Mission</h4>
+          <p style="color: #cbd5e1; font-size: 0.85rem; line-height: 1.6;">National Mission on High Yielding Seeds provides transparent citizen grievance mechanisms.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Government Policies</h4>
+          <ul class="footer-links">
+            <li><a href="policies.html#accessibility">Accessibility Statement</a></li>
+            <li><a href="policies.html#privacy">Privacy Policy</a></li>
+            <li><a href="policies.html#terms">Terms of Use</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Important Links</h4>
+          <ul class="footer-links">
+            <li><a href="https://icar.org.in" target="_blank" rel="noopener noreferrer">ICAR Official Portal</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Nodal Officer</h4>
+          <p style="color: #cbd5e1; font-size: 0.85rem;">ADG (Seeds), Krishi Bhavan, Dr. Rajendra Prasad Road, New Delhi - 110 001</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <div class="footer-meta-text">Page Last Updated: <strong class="dynamic-last-updated">17 September 2026</strong></div>
+        <div class="footer-compliance-tag">GIGW 3.0 & CERT-In Compliant Architecture</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/accessibility.js"></script>
+  <script src="assets/js/forms.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/ai-nav-bot.js"></script>
+</body>
+</html>
+
+
+

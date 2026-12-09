@@ -1,0 +1,7 @@
+{
+  "name": "icar-seeds-portal",
+  "private": true,
+  "scripts": {
+    "dev": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\backend\\server.ps1"
+  }
+}

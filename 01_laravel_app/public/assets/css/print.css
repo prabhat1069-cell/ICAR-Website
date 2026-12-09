@@ -1,0 +1,79 @@
+/**
+ * ICAR - National Mission on High Yielding Seeds
+ * Print Stylesheet
+ */
+
+@media print {
+  /* Hide interactive non-content UI */
+  .gov-identity-bar,
+  .main-navigation,
+  .notice-ticker-bar,
+  .breadcrumb-bar,
+  .portal-footer,
+  .no-print,
+  .btn,
+  .modal-close,
+  .variety-filter-bar,
+  .hero-actions,
+  #modal-site-search {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+    line-height: 1.4 !important;
+  }
+
+  .main-header {
+    border-bottom: 2px solid #000000 !important;
+    box-shadow: none !important;
+    padding: 10px 0 !important;
+  }
+
+  .content-section {
+    padding: 10px 0 !important;
+  }
+
+  .portal-modal-card,
+  .form-card,
+  .variety-card,
+  .stat-box {
+    box-shadow: none !important;
+    border: 1px solid #333333 !important;
+    page-break-inside: avoid;
+  }
+
+  .table {
+    border: 1px solid #000000 !important;
+    font-size: 9pt !important;
+  }
+
+  .table th, .table td {
+    border: 1px solid #000000 !important;
+    padding: 6px 8px !important;
+  }
+
+  .table thead th {
+    background-color: #f0f0f0 !important;
+    color: #000000 !important;
+  }
+
+  /* Show URLs for external citations */
+  a[href^="http"]:after {
+    content: " (" attr(href) ")";
+    font-size: 80%;
+  }
+
+  .print-area {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .receipt-stamp {
+    border: 2px solid #000000 !important;
+    color: #000000 !important;
+  }
+}

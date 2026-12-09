@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="56" height="56" role="img" aria-label="Indian Council of Agricultural Research Logo">
+  <title>ICAR Seal</title>
+  <desc>Stylized official seal of ICAR featuring ears of high-yielding wheat grain</desc>
+  <circle cx="50" cy="50" r="47" fill="#ffffff" stroke="#1b5e20" stroke-width="3"/>
+  <circle cx="50" cy="50" r="41" fill="none" stroke="#003366" stroke-width="1.5" stroke-dasharray="3,2"/>
+  
+  <!-- Outer Ring Text (Circular feel) -->
+  <path id="curve" d="M 20 50 A 30 30 0 1 1 80 50" fill="none"/>
+  
+  <!-- Central Wheat Stalks -->
+  <g stroke="#1b5e20" stroke-width="2" fill="#2e7d32">
+    <!-- Center stem -->
+    <path d="M50,82 L50,22"/>
+    <!-- Grain grains -->
+    <path d="M50,25 C45,23 45,18 50,15 C55,18 55,23 50,25 Z" fill="#b78103" stroke="#8c6200"/>
+    <path d="M50,34 C43,32 43,26 49,24 C50,27 50,31 50,34 Z" fill="#b78103" stroke="#8c6200"/>
+    <path d="M50,34 C57,32 57,26 51,24 C50,27 50,31 50,34 Z" fill="#b78103" stroke="#8c6200"/>
+    
+    <path d="M50,45 C41,42 41,35 49,33 C50,37 50,41 50,45 Z" fill="#b78103" stroke="#8c6200"/>
+    <path d="M50,45 C59,42 59,35 51,33 C50,37 50,41 50,45 Z" fill="#b78103" stroke="#8c6200"/>
+    
+    <path d="M50,56 C40,53 40,45 49,43 C50,47 50,52 50,56 Z" fill="#b78103" stroke="#8c6200"/>
+    <path d="M50,56 C60,53 60,45 51,43 C50,47 50,52 50,56 Z" fill="#b78103" stroke="#8c6200"/>
+
+    <path d="M50,67 C41,64 41,56 49,54 C50,58 50,63 50,67 Z" fill="#b78103" stroke="#8c6200"/>
+    <path d="M50,67 C59,64 59,56 51,54 C50,58 50,63 50,67 Z" fill="#b78103" stroke="#8c6200"/>
+  </g>
+  
+  <!-- Base Banner -->
+  <path d="M28,78 Q50,86 72,78 L70,86 Q50,92 30,86 Z" fill="#003366"/>
+  <text x="50" y="85" font-family="'Segoe UI', Arial, sans-serif" font-size="7" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1">ICAR - भाकृअनुप</text>
+</svg>

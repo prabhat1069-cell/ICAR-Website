@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seed Variety Database | ICAR – National Mission on High Yielding Seeds</title>
+  <meta name="description" content="Searchable national repository of ICAR-notified high-yielding, climate-resilient, and biofortified crop varieties. Filter by crop, season, zone, and yield.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/accessibility.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link" data-i18n="skipToMain">Skip to Main Content</a>
+
+  <!-- TOP BAR -->
+  <header class="gov-identity-bar" role="region" aria-label="Government of India Identity and Accessibility Controls">
+    <div class="gov-bar-container">
+      <div class="gov-identity-left">
+        <div class="national-flag-icon" aria-hidden="true"></div>
+        <span class="gov-india-title" data-i18n="govIndia">GOVERNMENT OF INDIA</span>
+        <span aria-hidden="true" style="color: #64748b;">|</span>
+        <span class="gov-dept-name" data-i18n="ministryTitle">MINISTRY OF AGRICULTURE & FARMERS WELFARE</span>
+      </div>
+      <div class="gov-accessibility-tools">
+        <div class="tool-group">
+          <button id="btn-font-decrease" class="tool-btn">A-</button>
+          <button id="btn-font-reset" class="tool-btn">A</button>
+          <button id="btn-font-increase" class="tool-btn">A+</button>
+        </div>
+        <div class="tool-group">
+          <button id="btn-theme-normal" class="tool-btn">Normal</button>
+          <button id="btn-theme-high-contrast" class="tool-btn">High Contrast</button>
+          <button id="btn-theme-dark" class="tool-btn">Dark</button>
+        </div>
+        <button id="btn-dyslexic-toggle" class="tool-btn">Dyslexia Font</button>
+        <button id="btn-speech-toggle" class="tool-btn"><span aria-hidden="true">🔊</span> Voice</button>
+        <button id="btn-language-toggle" class="tool-btn btn-lang" onclick="window.I18N.toggleLanguage()">हिन्दी</button>
+        <a href="admin-portal/login.html" class="tool-btn" style="background: #002244; color: #ffd700; border: 1px solid #ffd700; text-decoration: none; font-weight: bold;" title="Authorized Official CMS Login">🔐 Official Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN HEADER -->
+  <div class="main-header" role="banner">
+    <div class="header-container">
+      <a href="index.html" class="brand-wrapper">
+        <img src="assets/icons/emblem.svg" alt="State Emblem of India" class="brand-emblem-svg" width="50" height="60">
+        <img src="assets/icons/icar-logo.svg" alt="ICAR Logo" class="brand-emblem-svg" width="56" height="56">
+        <div class="brand-titles">
+          <span class="brand-apex" data-i18n="icarTitle">Indian Council of Agricultural Research (ICAR)</span>
+          <h1 class="brand-portal-title" data-i18n="portalTitle">National Mission on High Yielding Seeds</h1>
+          <span class="brand-tagline">National Registry of Notified High-Yielding Crop Varieties</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <button id="btn-site-search-open" class="btn-header-search">
+          <span aria-hidden="true">🔍</span> Search Portal
+        </button>
+        <button id="btn-nav-toggle" class="btn-hamburger" aria-expanded="false" aria-controls="main-nav-menu">☰</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="main-navigation" role="navigation" aria-label="Primary Navigation">
+    <div class="nav-container">
+      <ul id="main-nav-menu" class="nav-menu" role="menubar">
+        <li class="nav-item" role="none"><a href="index.html" class="nav-link" role="menuitem" data-i18n="navHome">Home</a></li>
+        <li class="nav-item" role="none"><a href="about.html" class="nav-link" role="menuitem" data-i18n="navAbout">About Mission</a></li>
+        <li class="nav-item active" role="none"><a href="varieties.html" class="nav-link" role="menuitem" data-i18n="navVarieties">Variety Database</a></li>
+        <li class="nav-item" role="none"><a href="research.html" class="nav-link" role="menuitem" data-i18n="navResearch">Research & Innovation</a></li>
+        <li class="nav-item" role="none"><a href="documents.html" class="nav-link" role="menuitem" data-i18n="navDocuments">Documents & Circulars</a></li>
+        <li class="nav-item" role="none"><a href="dashboard.html" class="nav-link" role="menuitem" data-i18n="navDashboard">Statistics Dashboard</a></li>
+        <li class="nav-item" role="none"><a href="grievance.html" class="nav-link" role="menuitem" data-i18n="navGrievance">Citizen Grievance</a></li>
+        <li class="nav-item" role="none"><a href="admin-portal/login.html" class="nav-link" role="menuitem" data-i18n="navAdmin">Admin CMS Portal</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb-bar" role="navigation" aria-label="Breadcrumb">
+    <div class="breadcrumb-container">
+      <ol class="breadcrumb-list">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">National Variety Database</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content" class="content-section" role="main">
+    <div class="content-container">
+      <div class="section-header">
+        <h1 class="section-title">National Maize (Corn / मक्का) Variety Search & Registry</h1>
+        <p class="section-subtitle">Official ICAR-IIMR registry of notified High-Yielding Single Cross Hybrids, Quality Protein Maize (QPM), Provitamin-A Biofortified, Sweet Corn, Baby Corn, and Popcorn cultivars.</p>
+      </div>
+
+      <!-- Advanced Filter Form -->
+      <div class="variety-filter-bar">
+        <div class="filter-group">
+          <label for="variety-search-input">Search Maize Variety / Trait / Center</label>
+          <input type="text" id="variety-search-input" class="form-input" placeholder="e.g. Pusa Vivek QPM 9, HQPM 1, DMRH 1308, Sweet Corn, Baby Corn, Lysine...">
+        </div>
+        <div class="filter-group">
+          <label for="filter-crop-category">Maize Type / Category</label>
+          <select id="filter-crop-category" class="form-select">
+            <option value="all">All Maize Types (सभी मक्का प्रकार)</option>
+            <option value="grain_hybrids">Grain / Field Hybrids (सामान्य दाना मक्का संकर)</option>
+            <option value="qpm">Quality Protein Maize - QPM (उच्च गुणवत्ता प्रोटीन मक्का)</option>
+            <option value="biofortified_vitA">Biofortified Provitamin-A (प्रोविटामिन-ए मक्का)</option>
+            <option value="specialty_sweet">Sweet Corn (स्वीट कॉर्न)</option>
+            <option value="specialty_baby">Baby Corn (बेबी कॉर्न)</option>
+            <option value="specialty_pop">Popcorn (पॉपकॉर्न)</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-season">Growing Season</label>
+          <select id="filter-season" class="form-select">
+            <option value="all">All Seasons (सभी मौसम)</option>
+            <option value="Kharif">Kharif (खरीफ मक्का)</option>
+            <option value="Rabi">Rabi (रबी मक्का)</option>
+            <option value="Spring">Spring / Summer (बसंत एवं जायद)</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-biofortified">Biofortification Status</label>
+          <select id="filter-biofortified" class="form-select">
+            <option value="all">All Maize Varieties</option>
+            <option value="yes">Biofortified / QPM Only (जैव-संवर्धित / QPM)</option>
+            <option value="no">Standard Field Grain Hybrids</option>
+          </select>
+        </div>
+        <div style="align-self: flex-end;">
+          <button id="btn-reset-filters" class="btn btn-secondary btn-sm">Reset All Filters</button>
+        </div>
+      </div>
+
+      <!-- Live Count Display -->
+      <div id="variety-count-display" class="mb-3 font-weight-bold" style="font-size: 0.95rem; color: var(--gov-blue-dark);" aria-live="polite">
+        Loading verified seed database...
+      </div>
+
+      <!-- Variety Cards Container -->
+      <div id="variety-grid-container" class="variety-cards-grid">
+        <!-- Injected via seed-database.js -->
+      </div>
+    </div>
+  </main>
+
+  <!-- SEARCH MODAL -->
+  <div id="modal-site-search" class="portal-modal-overlay" role="dialog" aria-modal="true">
+    <div class="portal-modal-card modal-lg">
+      <div class="modal-header">
+        <h3 class="modal-title">Search Portal</h3>
+        <button id="btn-search-close" class="modal-close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <input type="search" id="site-search-input" class="form-control" placeholder="Search...">
+        <div id="site-search-results" class="search-results-container py-3"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="portal-footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About the Mission</h4>
+          <p style="color: #cbd5e1; font-size: 0.85rem; line-height: 1.6;">National Mission on High Yielding Seeds provides certified seed varietal guidance to Indian farmers.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Government Policies</h4>
+          <ul class="footer-links">
+            <li><a href="policies.html#accessibility">Accessibility Statement</a></li>
+            <li><a href="policies.html#privacy">Privacy Policy</a></li>
+            <li><a href="policies.html#copyright">Copyright Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Important Links</h4>
+          <ul class="footer-links">
+            <li><a href="https://icar.org.in" target="_blank" rel="noopener noreferrer">ICAR Official Portal</a></li>
+            <li><a href="dashboard.html">Public Dashboard</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p style="color: #cbd5e1; font-size: 0.85rem;">Krishi Bhavan, Dr. Rajendra Prasad Road, New Delhi - 110 001</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <div class="footer-meta-text">Page Last Updated: <strong class="dynamic-last-updated">17 September 2026</strong></div>
+        <div class="footer-compliance-tag">GIGW 3.0 & CERT-In Compliant Architecture</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/accessibility.js"></script>
+  <script src="assets/js/seed-database.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/ai-nav-bot.js"></script>
+</body>
+</html>
+
+
+

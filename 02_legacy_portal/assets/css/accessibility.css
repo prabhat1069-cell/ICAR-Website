@@ -1,0 +1,212 @@
+/**
+ * ICAR - National Mission on High Yielding Seeds
+ * Accessibility Stylesheet (WCAG 2.1 Level AA / AAA & GIGW 3.0)
+ */
+
+/* Screen Reader Only Utility */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* High-Visibility Focus Outline (Mandatory WCAG 2.4.7) */
+*:focus-visible {
+  outline: 3px solid #ff9933 !important;
+  outline-offset: 2px !important;
+}
+
+/* Reduced Motion Override (WCAG 2.3.3) */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Dyslexia-Friendly Font Mode */
+.font-dyslexic body,
+.font-dyslexic input,
+.font-dyslexic select,
+.font-dyslexic textarea,
+.font-dyslexic button {
+  font-family: 'Comic Sans MS', 'Trebuchet MS', 'Arial Rounded MT Bold', sans-serif !important;
+  letter-spacing: 0.05em !important;
+  word-spacing: 0.1em !important;
+  line-height: 1.8 !important;
+}
+
+/* HIGH CONTRAST THEME (Yellow on Black / High Luminance Ratio > 15:1) */
+.theme-high-contrast {
+  --text-primary: #ffffff !important;
+  --text-secondary: #ffff99 !important;
+  --text-muted: #e6e6e6 !important;
+  --bg-page: #000000 !important;
+  --bg-surface: #0a0a0a !important;
+  --border-color: #ffd700 !important;
+  --border-color-dark: #ffd700 !important;
+  --gov-blue: #001a33 !important;
+  --gov-blue-dark: #000000 !important;
+  --gov-blue-light: #ffd700 !important;
+  --gov-blue-subtle: #111111 !important;
+  --agri-green: #003300 !important;
+  --agri-green-dark: #ffd700 !important;
+  --agri-green-subtle: #141414 !important;
+}
+
+.theme-high-contrast body {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+.theme-high-contrast a {
+  color: #ffd700 !important;
+  text-decoration: underline !important;
+}
+
+.theme-high-contrast .main-header,
+.theme-high-contrast .main-navigation,
+.theme-high-contrast .gov-identity-bar,
+.theme-high-contrast .hero-section,
+.theme-high-contrast .stats-strip,
+.theme-high-contrast .stat-box,
+.theme-high-contrast .variety-card,
+.theme-high-contrast .pillar-card,
+.theme-high-contrast .form-card,
+.theme-high-contrast .portal-modal-card,
+.theme-high-contrast .portal-footer,
+.theme-high-contrast .main-footer,
+.theme-high-contrast .breadcrumb-bar,
+.theme-high-contrast .notice-ticker-bar {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffd700 !important;
+}
+
+.theme-high-contrast .hero-title,
+.theme-high-contrast .section-title,
+.theme-high-contrast .variety-title,
+.theme-high-contrast .stat-number,
+.theme-high-contrast .modal-title {
+  color: #ffd700 !important;
+}
+
+.theme-high-contrast .table {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid #ffd700 !important;
+}
+
+.theme-high-contrast .table th,
+.theme-high-contrast .table td {
+  border: 1px solid #ffd700 !important;
+  color: #ffffff !important;
+}
+
+.theme-high-contrast .table thead th {
+  background-color: #1a1a1a !important;
+  color: #ffd700 !important;
+}
+
+.theme-high-contrast .table-striped tbody tr:nth-of-type(odd) {
+  background-color: #0d0d0d !important;
+}
+
+.theme-high-contrast .btn-primary {
+  background-color: #ffd700 !important;
+  color: #000000 !important;
+  border: 2px solid #ffffff !important;
+  font-weight: 800 !important;
+}
+
+.theme-high-contrast .btn-secondary,
+.theme-high-contrast .btn-outline-primary {
+  background-color: #000000 !important;
+  color: #ffd700 !important;
+  border: 2px solid #ffd700 !important;
+}
+
+.theme-high-contrast .form-control,
+.theme-high-contrast .form-select {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid #ffd700 !important;
+}
+
+.theme-high-contrast .badge {
+  background-color: #000000 !important;
+  color: #ffd700 !important;
+  border: 1px solid #ffd700 !important;
+}
+
+/* DARK MODE THEME */
+.theme-dark {
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --bg-page: #0f172a;
+  --bg-surface: #1e293b;
+  --border-color: #334155;
+  --border-color-dark: #475569;
+  --gov-blue-dark: #020617;
+  --gov-blue: #0f172a;
+  --gov-blue-light: #38bdf8;
+  --gov-blue-subtle: #1e293b;
+  --agri-green-subtle: #14532d;
+}
+
+.theme-dark body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
+
+.theme-dark .main-header,
+.theme-dark .stats-strip,
+.theme-dark .stat-box,
+.theme-dark .variety-card,
+.theme-dark .pillar-card,
+.theme-dark .form-card,
+.theme-dark .portal-modal-card,
+.theme-dark .breadcrumb-bar,
+.theme-dark .table {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+.theme-dark .hero-title,
+.theme-dark .section-title,
+.theme-dark .variety-title,
+.theme-dark .stat-number {
+  color: #38bdf8;
+}
+
+.theme-dark .table thead th {
+  background-color: #0f172a;
+  color: #38bdf8;
+}
+
+.theme-dark .table-striped tbody tr:nth-of-type(odd) {
+  background-color: #1e293b;
+}
+
+.theme-dark .table th,
+.theme-dark .table td {
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+.theme-dark .form-control,
+.theme-dark .form-select {
+  background-color: #0f172a;
+  color: #f1f5f9;
+  border-color: var(--border-color);
+}

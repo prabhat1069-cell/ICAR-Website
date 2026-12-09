@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin CMS & Workflow Portal | ICAR – National Mission on High Yielding Seeds</title>
+  <meta name="description" content="Secure administrative content management portal with Role-Based Access Control (RBAC), Maker-Checker approval workflow, and CERT-In aligned audit trails.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/accessibility.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
+  <style>
+    .cms-dashboard-strip {
+      background: #f1f5f9;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .workflow-timeline {
+      list-style: none;
+      border-left: 2px solid var(--gov-blue);
+      padding-left: 16px;
+      margin-top: 14px;
+    }
+    .workflow-timeline li {
+      margin-bottom: 16px;
+      position: relative;
+    }
+    .workflow-timeline li::before {
+      content: "";
+      position: absolute;
+      left: -22px;
+      top: 4px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--gov-blue);
+    }
+    .timeline-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .timeline-remarks {
+      font-size: 0.875rem;
+      margin-top: 4px;
+      background: #f8fafc;
+      padding: 6px 10px;
+      border-radius: 4px;
+      border: 1px solid #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link" data-i18n="skipToMain">Skip to Main Content</a>
+
+  <!-- TOP BAR -->
+  <header class="gov-identity-bar" role="region" aria-label="Government of India Identity and Accessibility Controls">
+    <div class="gov-bar-container">
+      <div class="gov-identity-left">
+        <div class="national-flag-icon" aria-hidden="true"></div>
+        <span class="gov-india-title" data-i18n="govIndia">GOVERNMENT OF INDIA</span>
+        <span aria-hidden="true" style="color: #64748b;">|</span>
+        <span class="gov-dept-name">SECURE CMS GOVERNANCE WORKFLOW</span>
+      </div>
+      <div class="gov-accessibility-tools">
+        <div class="tool-group">
+          <button id="btn-font-decrease" class="tool-btn">A-</button>
+          <button id="btn-font-reset" class="tool-btn">A</button>
+          <button id="btn-font-increase" class="tool-btn">A+</button>
+        </div>
+        <div class="tool-group">
+          <button id="btn-theme-normal" class="tool-btn">Normal</button>
+          <button id="btn-theme-high-contrast" class="tool-btn">High Contrast</button>
+          <button id="btn-theme-dark" class="tool-btn">Dark</button>
+        </div>
+        <button id="btn-dyslexic-toggle" class="tool-btn">Dyslexia Font</button>
+        <button id="btn-speech-toggle" class="tool-btn"><span aria-hidden="true">🔊</span> Voice</button>
+        <button id="btn-language-toggle" class="tool-btn btn-lang" onclick="window.I18N.toggleLanguage()">हिन्दी</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN HEADER -->
+  <div class="main-header" role="banner">
+    <div class="header-container">
+      <a href="index.html" class="brand-wrapper">
+        <img src="assets/icons/emblem.svg" alt="State Emblem of India" class="brand-emblem-svg" width="50" height="60">
+        <img src="assets/icons/icar-logo.svg" alt="ICAR Logo" class="brand-emblem-svg" width="56" height="56">
+        <div class="brand-titles">
+          <span class="brand-apex">Indian Council of Agricultural Research (ICAR)</span>
+          <h1 class="brand-portal-title">Government CMS & Editorial Approval System</h1>
+          <span class="brand-tagline">Maker-Checker Publishing Workflow & Security Audit Trail</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a href="index.html" class="btn btn-sm btn-outline-primary">&larr; Return to Public Portal</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="main-navigation" role="navigation" aria-label="Primary Navigation">
+    <div class="nav-container">
+      <ul id="main-nav-menu" class="nav-menu" role="menubar">
+        <li class="nav-item" role="none"><a href="index.html" class="nav-link" role="menuitem" data-i18n="navHome">Home</a></li>
+        <li class="nav-item" role="none"><a href="about.html" class="nav-link" role="menuitem" data-i18n="navAbout">About Mission</a></li>
+        <li class="nav-item" role="none"><a href="varieties.html" class="nav-link" role="menuitem" data-i18n="navVarieties">Variety Database</a></li>
+        <li class="nav-item" role="none"><a href="research.html" class="nav-link" role="menuitem" data-i18n="navResearch">Research & Innovation</a></li>
+        <li class="nav-item" role="none"><a href="documents.html" class="nav-link" role="menuitem" data-i18n="navDocuments">Documents & Circulars</a></li>
+        <li class="nav-item" role="none"><a href="dashboard.html" class="nav-link" role="menuitem" data-i18n="navDashboard">Statistics Dashboard</a></li>
+        <li class="nav-item" role="none"><a href="grievance.html" class="nav-link" role="menuitem" data-i18n="navGrievance">Citizen Grievance</a></li>
+        <li class="nav-item active" role="none"><a href="admin.html" class="nav-link" role="menuitem" data-i18n="navAdmin">Admin CMS Portal</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb-bar" role="navigation" aria-label="Breadcrumb">
+    <div class="breadcrumb-container">
+      <ol class="breadcrumb-list">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Admin CMS & Approval Workflow</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content" class="content-section" role="main">
+    <div class="content-container">
+      <div class="section-header">
+        <h1 class="section-title">Government CMS Content Workflow & Role-Based Access Control</h1>
+        <p class="section-subtitle">GIGW 3.0 Maker-Checker Content Approval Model. No content is published without multi-tier verification and permanent audit logging.</p>
+      </div>
+
+      <!-- Security Status Alert -->
+      <div class="alert-box alert-success mb-3">
+        <strong>CERT-In Security Mode Active:</strong> TLS 1.3 Strict Session Enforcement | Role-Based Access Control (RBAC) | Anti-Tamper Security Audit Logging Enabled.
+      </div>
+
+      <!-- Direct Admin Portal CTA -->
+      <div class="alert-box alert-warning mb-3" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; background: #fffbeb; border: 2px solid #f59e0b;">
+        <div>
+          <strong style="color: #92400e; font-size: 0.95rem;">🔐 Standalone Admin Management Portal:</strong>
+          <p style="margin: 4px 0 0 0; font-size: 0.85rem; color: #78350f;">
+            Admin has <strong>direct editing access</strong> to modify, add, and delete Maize varieties, edit mission KPIs, and publish ticker notices directly with ID, password, and 2FA authentication.
+          </p>
+        </div>
+        <a href="admin-portal/login.html" class="btn btn-primary" style="font-weight: 700; white-space: nowrap;">
+          Open Dedicated Admin Portal &rarr;
+        </a>
+      </div>
+
+      <!-- Active Persona / Role Switcher -->
+      <div class="cms-dashboard-strip">
+        <div>
+          <span id="admin-current-role-badge" class="badge badge-primary" style="font-size: 0.875rem; padding: 6px 12px;">
+            Active Role: Content Editor (rajesh.sharma@icar.gov.in)
+          </span>
+          <span class="text-muted ml-2" style="font-size: 0.85rem;">(Demonstration Role Switcher for Government Audit Review)</span>
+        </div>
+
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <label for="admin-role-switcher" style="font-size: 0.85rem; font-weight: 700;">Simulate Role:</label>
+          <select id="admin-role-switcher" class="form-select" style="padding: 6px 12px; font-size: 0.85rem;">
+            <option value="Editor">Content Editor (Can Draft & Submit)</option>
+            <option value="Reviewer">Nodal Reviewer (Can Review & Approve)</option>
+            <option value="Publisher">Publisher / Director General (Can Publish Live)</option>
+            <option value="SuperAdmin">Super Administrator (Full System Audit)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Workflow Status Pipeline -->
+      <div class="form-card mb-4" style="max-width: 100%;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+          <div>
+            <h2 style="font-size: 1.25rem; color: var(--gov-blue-dark); margin-bottom: 4px;">
+              Content Approval Pipeline (Maker-Checker Workflow)
+            </h2>
+            <p class="text-muted" style="font-size: 0.85rem;">
+              Workflow: <code>Draft</code> &rarr; <code>In Review</code> &rarr; <code>Approved</code> &rarr; <code>Published</code>
+            </p>
+          </div>
+          <button class="btn btn-sm btn-primary" onclick="document.getElementById('section-create-draft').scrollIntoView({ behavior: 'smooth' })">
+            + Create New Item Draft
+          </button>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped" aria-label="CMS Content Approval Queue">
+            <thead>
+              <tr>
+                <th scope="col" style="width: 12%;">Item ID</th>
+                <th scope="col" style="width: 40%;">Title & Metadata</th>
+                <th scope="col" style="width: 14%;">Current Status</th>
+                <th scope="col" style="width: 16%;">Created / Modified</th>
+                <th scope="col" style="width: 18%;">Governance Actions</th>
+              </tr>
+            </thead>
+            <tbody id="cms-workflow-tbody">
+              <!-- Populated by admin-cms.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Create New Content Draft Form -->
+      <div id="section-create-draft" class="form-card mb-4" style="max-width: 100%;">
+        <h2 style="font-size: 1.25rem; color: var(--gov-blue-dark); margin-bottom: 16px;">Create New Content Item (Draft Stage)</h2>
+        <form id="form-new-cms-item">
+          <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 16px;">
+            <div class="form-group">
+              <label for="draft-title" class="form-label">Content Title / Notification Subject <span class="required-indicator">*</span></label>
+              <input type="text" id="draft-title" class="form-control" placeholder="e.g. Notification of High-Protein Pearl Millet Variety MPMH 21" required>
+            </div>
+            <div class="form-group">
+              <label for="draft-category" class="form-label">Category <span class="required-indicator">*</span></label>
+              <select id="draft-category" class="form-control" required>
+                <option value="Seed Variety">Seed Variety Notification</option>
+                <option value="Circular / OM">Circular / Office Memorandum</option>
+                <option value="Tender">Procurement Tender</option>
+                <option value="Technical Manual">Technical Report / Guidelines</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="draft-content" class="form-label">Detailed Content / Agronomic Dossier <span class="required-indicator">*</span></label>
+            <textarea id="draft-content" rows="4" class="form-control" placeholder="Provide full regulatory text, notifying authority, trial results, and recommendation parameters..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">
+            Save as Draft (प्रारूप सहेजें)
+          </button>
+        </form>
+      </div>
+
+      <!-- Security Audit Trail Log -->
+      <div class="form-card mb-4" style="max-width: 100%;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+          <div>
+            <h2 style="font-size: 1.25rem; color: var(--gov-blue-dark); margin-bottom: 4px;">
+              System Audit Trail Log (CERT-In Compliance)
+            </h2>
+            <p class="text-muted" style="font-size: 0.85rem;">Tamper-evident system activity log recording all authentication, authorization, and editorial events.</p>
+          </div>
+          <span class="badge badge-info">Retention: 365 Days</span>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped" aria-label="Security Audit Trail Records">
+            <thead>
+              <tr>
+                <th scope="col">Timestamp (IST)</th>
+                <th scope="col">User & Role</th>
+                <th scope="col">Action Event</th>
+                <th scope="col">Target Entity</th>
+                <th scope="col">IP Address / Origin</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody id="admin-audit-tbody">
+              <!-- Populated by admin-cms.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- SEARCH MODAL -->
+  <div id="modal-site-search" class="portal-modal-overlay" role="dialog" aria-modal="true">
+    <div class="portal-modal-card modal-lg">
+      <div class="modal-header">
+        <h3 class="modal-title">Search Portal</h3>
+        <button id="btn-search-close" class="modal-close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <input type="search" id="site-search-input" class="form-control" placeholder="Search...">
+        <div id="site-search-results" class="search-results-container py-3"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="portal-footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About the CMS</h4>
+          <p style="color: #cbd5e1; font-size: 0.85rem; line-height: 1.6;">ICAR Government Content Management Portal aligned with CERT-In access controls and GIGW 3.0 approval workflows.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Government Policies</h4>
+          <ul class="footer-links">
+            <li><a href="policies.html#security">Cybersecurity Policy</a></li>
+            <li><a href="policies.html#review">Content Review Policy</a></li>
+            <li><a href="policies.html#archival">Content Archival Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Important Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Public Portal</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Security Contact</h4>
+          <p style="color: #cbd5e1; font-size: 0.85rem;">CISO, ICAR HQ, Krishi Bhavan, New Delhi - 110 001</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <div class="footer-meta-text">Page Last Updated: <strong class="dynamic-last-updated">17 September 2026</strong></div>
+        <div class="footer-compliance-tag">GIGW 3.0 & CERT-In Compliant Architecture</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/accessibility.js"></script>
+  <script src="assets/js/admin-cms.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

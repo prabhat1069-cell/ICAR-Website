@@ -1,0 +1,44 @@
+# Environment & Secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+auth.json
+
+# Databases & Local Runtime Data
+*.sqlite
+*.sqlite3
+*.db
+01_laravel_app/database/*.sqlite
+02_legacy_portal/backend/*.sqlite
+
+# Dependencies & Build Artifacts
+node_modules/
+vendor/
+01_laravel_app/public/build/
+01_laravel_app/public/hot
+01_laravel_app/public/storage
+
+# Laravel Storage Caches & Logs
+*.log
+01_laravel_app/storage/logs/*
+!01_laravel_app/storage/logs/.gitkeep
+01_laravel_app/storage/framework/cache/*
+!01_laravel_app/storage/framework/cache/.gitkeep
+01_laravel_app/storage/framework/sessions/*
+!01_laravel_app/storage/framework/sessions/.gitkeep
+01_laravel_app/storage/framework/views/*
+!01_laravel_app/storage/framework/views/.gitkeep
+.phpunit.result.cache
+.phpunit.cache/
+
+# Installers, Local Tools & OS/IDE Files
+04_installers/
+*.exe
+.tools/
+.vscode/
+.idea/
+.fleet/
+.DS_Store
+Thumbs.db

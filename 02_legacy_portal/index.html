@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>ICAR – National Mission on High Yielding Seeds | Government of India</title>
+  <meta name="description" content="Official portal of the ICAR National Mission on High Yielding Seeds under Ministry of Agriculture and Farmers Welfare, Government of India. Database of notified crop varieties, breeder seed allocation, and farmer advisory.">
+  <meta name="keywords" content="ICAR, National Mission on High Yielding Seeds, high yielding varieties, certified seeds, breeder seeds, DARE, agriculture India, climate resilient crops, biofortification">
+  <meta name="author" content="Indian Council of Agricultural Research (ICAR), New Delhi">
+  
+  <!-- Open Graph Meta -->
+  <meta property="og:title" content="ICAR – National Mission on High Yielding Seeds">
+  <meta property="og:description" content="Empowering Indian Agriculture through Certified High-Yielding, Climate-Resilient and Biofortified Crop Varieties.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://seeds.icar.gov.in/">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/accessibility.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
+</head>
+<body>
+
+  <!-- Skip to Main Content Link (GIGW 3.0 Mandatory Requirement) -->
+  <a href="#main-content" class="skip-link" data-i18n="skipToMain">Skip to Main Content (मुख्य विषयवस्तु पर जाएं)</a>
+
+  <!-- TOP GOVERNMENT IDENTITY & ACCESSIBILITY TOOLBAR -->
+  <header class="gov-identity-bar" role="region" aria-label="Government of India Identity and Accessibility Controls">
+    <div class="gov-bar-container">
+      <div class="gov-identity-left">
+        <div class="national-flag-icon" aria-hidden="true"></div>
+        <span class="gov-india-title" data-i18n="govIndia">GOVERNMENT OF INDIA</span>
+        <span aria-hidden="true" style="color: #64748b;">|</span>
+        <span class="gov-dept-name" data-i18n="ministryTitle">MINISTRY OF AGRICULTURE & FARMERS WELFARE</span>
+      </div>
+      <div class="gov-accessibility-tools">
+        <!-- Text Size Controls -->
+        <div class="tool-group" role="group" aria-label="Text Size Adjustment">
+          <button id="btn-font-decrease" class="tool-btn" aria-label="Decrease text font size">A-</button>
+          <button id="btn-font-reset" class="tool-btn" aria-label="Reset text font size to normal">A</button>
+          <button id="btn-font-increase" class="tool-btn" aria-label="Increase text font size">A+</button>
+        </div>
+
+        <!-- Color Contrast Theme Switchers -->
+        <div class="tool-group" role="group" aria-label="Color Contrast Modes">
+          <button id="btn-theme-normal" class="tool-btn" aria-label="Standard visual theme" title="Standard Theme">Normal</button>
+          <button id="btn-theme-high-contrast" class="tool-btn" aria-label="High contrast theme (Yellow on Black)" title="High Contrast">High Contrast</button>
+          <button id="btn-theme-dark" class="tool-btn" aria-label="Dark mode theme" title="Dark Mode">Dark</button>
+        </div>
+
+        <!-- Dyslexia Font Toggle -->
+        <button id="btn-dyslexic-toggle" class="tool-btn" aria-label="Toggle dyslexia-friendly typography" title="Dyslexia Font">Dyslexia Font</button>
+
+        <!-- Screen Reader Speech Helper -->
+        <button id="btn-speech-toggle" class="tool-btn" aria-label="Screen reader text-to-speech audio helper" aria-pressed="false" title="Audio Narrator">
+          <span aria-hidden="true">🔊</span> Voice Helper
+        </button>
+
+        <!-- Language Switcher (English / हिन्दी) -->
+        <button id="btn-language-toggle" class="tool-btn btn-lang" onclick="window.I18N.toggleLanguage()" aria-label="Switch language between English and Hindi">
+          हिन्दी
+        </button>
+
+        <!-- Official Admin Login -->
+        <a href="admin-portal/login.html" class="tool-btn" style="background: #002244; color: #ffd700; border: 1px solid #ffd700; text-decoration: none; font-weight: bold;" title="Authorized Official CMS Login">
+          🔐 Official Login
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN INSTITUTIONAL HEADER -->
+  <div class="main-header" role="banner">
+    <div class="header-container">
+      <a href="index.html" class="brand-wrapper" aria-label="ICAR National Mission on High Yielding Seeds - Home">
+        <img src="assets/icons/emblem.svg" alt="State Emblem of India" class="brand-emblem-svg" width="50" height="60">
+        <img src="assets/icons/icar-logo.svg" alt="Indian Council of Agricultural Research Logo" class="brand-emblem-svg" width="56" height="56">
+        <div class="brand-titles">
+          <span class="brand-apex" data-i18n="icarTitle">Indian Council of Agricultural Research (ICAR)</span>
+          <h1 class="brand-portal-title" data-i18n="portalTitle">National Mission on High Yielding Seeds</h1>
+          <span class="brand-tagline" data-i18n="portalSubtitle">Empowering Indian Agriculture through Certified High-Yielding, Climate-Resilient and Biofortified Crop Varieties</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <button id="btn-site-search-open" class="btn-header-search" aria-label="Open portal search dialog">
+          <span aria-hidden="true">🔍</span> Search Portal (खोजें)
+        </button>
+        <button id="btn-nav-toggle" class="btn-hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav-menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NAVIGATION BAR -->
+  <nav class="main-navigation" role="navigation" aria-label="Primary Navigation">
+    <div class="nav-container">
+      <ul id="main-nav-menu" class="nav-menu" role="menubar">
+        <li class="nav-item active" role="none"><a href="index.html" class="nav-link" role="menuitem" data-i18n="navHome">Home</a></li>
+        <li class="nav-item" role="none"><a href="about.html" class="nav-link" role="menuitem" data-i18n="navAbout">About Mission</a></li>
+        <li class="nav-item" role="none"><a href="varieties.html" class="nav-link" role="menuitem" data-i18n="navVarieties">Variety Database</a></li>
+        <li class="nav-item" role="none"><a href="research.html" class="nav-link" role="menuitem" data-i18n="navResearch">Research & Innovation</a></li>
+        <li class="nav-item" role="none"><a href="documents.html" class="nav-link" role="menuitem" data-i18n="navDocuments">Documents & Circulars</a></li>
+        <li class="nav-item" role="none"><a href="dashboard.html" class="nav-link" role="menuitem" data-i18n="navDashboard">Statistics Dashboard</a></li>
+        <li class="nav-item" role="none"><a href="grievance.html" class="nav-link" role="menuitem" data-i18n="navGrievance">Citizen Grievance</a></li>
+        <li class="nav-item" role="none"><a href="admin-portal/login.html" class="nav-link" role="menuitem" data-i18n="navAdmin">Admin CMS Portal</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- MOVING NOTICES TICKER (WITH GIGW-MANDATED PAUSE/PLAY CONTROL) -->
+  <div class="notice-ticker-bar" role="region" aria-label="Latest Mission Announcements Ticker">
+    <div class="ticker-container">
+      <span class="ticker-label" data-i18n="updatesTitle">Latest Updates</span>
+      <div id="notice-ticker-content" class="ticker-content" aria-live="off">
+        <!-- Populated dynamically by app.js -->
+        <span>Loading latest official circulars and notifications...</span>
+      </div>
+      <button id="btn-ticker-pause" class="btn-ticker-pause" aria-label="Pause or play moving notices ticker" aria-pressed="false">
+        <span aria-hidden="true">⏸</span> Pause
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT AREA -->
+  <main id="main-content" class="main-wrapper" role="main">
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="content-container hero-grid">
+        <div class="hero-content">
+          <span class="hero-tag" data-i18n="heroTag">Official Government of India Portal</span>
+          <h2 id="hero-heading" class="hero-title" data-i18n="portalTitle">National Mission on High Yielding Seeds</h2>
+          <p class="hero-subtitle" data-i18n="portalSubtitle">
+            Accelerating India's agricultural productivity and climate resilience through the development, production, and pan-India distribution of scientifically certified high-yielding, pest-resistant, and biofortified crop varieties.
+          </p>
+          <div class="hero-actions">
+            <a href="about.html" class="btn btn-primary">Mission Overview</a>
+            <a href="dashboard.html" class="btn btn-secondary">Mission Statistics</a>
+            <button type="button" class="btn btn-secondary" onclick="window.AI_NAV_BOT.open()" style="display: inline-flex; align-items: center; gap: 8px;">
+              <span aria-hidden="true">🌾</span> Ask AI Assistant
+            </button>
+          </div>
+        </div>
+        <div class="hero-stats-aside">
+          <div class="hero-stat-card">
+            <h3>Mission Targets (2026-27)</h3>
+            <ul class="hero-stat-list">
+              <li class="hero-stat-item">
+                <span>Notified Crop Varieties</span>
+                <strong>1,420+</strong>
+              </li>
+              <li class="hero-stat-item">
+                <span>Certified Seed Target</span>
+                <strong>85.4 Lakh Quintals</strong>
+              </li>
+              <li class="hero-stat-item">
+                <span>ICAR Institutes & SAUs</span>
+                <strong>104 Centres</strong>
+              </li>
+              <li class="hero-stat-item">
+                <span>KVK Extension Hubs</span>
+                <strong>731 Districts</strong>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEY MISSION STATISTICS STRIP -->
+    <section class="stats-strip" aria-labelledby="stats-heading">
+      <div class="content-container">
+        <div class="section-header">
+          <h2 id="stats-heading" class="section-title" data-i18n="statsHeading">Mission Milestones at a Glance</h2>
+          <p class="section-subtitle">Real-time indicators across crop development, seed multiplication, and farmer adoption.</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div id="stat-num-varieties" class="stat-number">1,420</div>
+            <div class="stat-label" data-i18n="statVarieties">Notified Varieties</div>
+          </div>
+          <div class="stat-box">
+            <div id="stat-num-crops" class="stat-number">48</div>
+            <div class="stat-label" data-i18n="statCrops">Crop Types Covered</div>
+          </div>
+          <div class="stat-box">
+            <div id="stat-num-institutes" class="stat-number">104</div>
+            <div class="stat-label" data-i18n="statInstitutes">ICAR Institutes & SAUs</div>
+          </div>
+          <div class="stat-box">
+            <div id="stat-num-kvk" class="stat-number">731</div>
+            <div class="stat-label" data-i18n="statKvk">KVKs for Extension</div>
+          </div>
+          <div class="stat-box">
+            <div id="stat-num-production" class="stat-number">85.4 Lakh</div>
+            <div class="stat-label" data-i18n="statSeedTarget">Lakh Quintals Seed Target</div>
+          </div>
+          <div class="stat-box">
+            <div id="stat-num-states" class="stat-number">36</div>
+            <div class="stat-label" data-i18n="statStates">States & UTs Covered</div>
+          </div>
+        </div>
+        <p class="stats-disclaimer">
+          <span class="badge badge-info">Source: ICAR National Seed Registry</span>
+          <span data-i18n="statsDisclaimer">Configurable Live Data — Connected with ICAR National Seed Information Registry</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- CORE MISSION PILLARS -->
+    <section class="content-section" aria-labelledby="pillars-heading">
+      <div class="content-container">
+        <div class="section-header">
+          <h2 id="pillars-heading" class="section-title" data-i18n="sectionHighlights">Mission Pillars & Core Strategic Priorities</h2>
+          <p class="section-subtitle" data-i18n="sectionHighlightsSub">
+            End-to-end framework from genomic laboratory innovation to certified seed distribution in farmers' fields.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">🌾</div>
+            <h3 data-i18n="pillar1Title">High-Yielding Varieties</h3>
+            <p data-i18n="pillar1Desc">Targeted breeding for yield acceleration, pest immunity, and quality traits across agro-climatic zones.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">🏷️</div>
+            <h3 data-i18n="pillar2Title">Breeder to Certified Chain</h3>
+            <p data-i18n="pillar2Desc">100% digital tracking of breeder seed indenting, foundation multiplication, and certified bag tagging.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">☀️</div>
+            <h3 data-i18n="pillar3Title">Climate-Resilient Breeding</h3>
+            <p data-i18n="pillar3Desc">Developing varieties resistant to terminal heat, drought, waterlogging, and soil salinity.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">🧪</div>
+            <h3 data-i18n="pillar4Title">National Biofortification</h3>
+            <p data-i18n="pillar4Desc">Infusing essential micronutrients (Iron, Zinc, Protein, Calcium) into staple food crops to counter hidden hunger.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED VARIETIES PREVIEW SECTION -->
+    <section class="content-section" aria-labelledby="featured-heading">
+      <div class="content-container">
+        <div class="section-header">
+          <h2 id="featured-heading" class="section-title">Featured High-Yielding &amp; Biofortified Maize Cultivars</h2>
+          <p class="section-subtitle">Scientifically validated cultivars released through Central Sub-Committee on Crop Standards.</p>
+        </div>
+
+        <div class="pillars-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+          <div class="pillar-card" style="border-left-color: var(--agri-green);">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px;">
+              <span class="badge badge-biofortified">Pusa Vivek QPM 9</span>
+              <span class="badge badge-info">Kharif &amp; Spring</span>
+            </div>
+            <h3 style="margin-top: 6px; font-size: 1.15rem; color: var(--gov-blue-dark);">Pusa Vivek QPM 9 (Biofortified)</h3>
+            <p style="font-size: 0.875rem; color: #475569; margin: 8px 0; line-height: 1.5;">
+              India's first multi-biofortified maize rich in Provitamin-A (8.15 ppm), high lysine (0.36%) and tryptophan (0.83%).
+            </p>
+            <div style="background: #f1f5f9; padding: 8px 12px; border-radius: 4px; font-size: 0.8125rem; margin-top: 10px;">
+              <strong>Yield Potential:</strong> 68.5 q/ha | <strong>Maturity:</strong> 88 days
+            </div>
+            <div style="margin-top: 12px;">
+              <a href="varieties.html" class="btn btn-sm btn-secondary" style="width: 100%; text-align: center;">View in Database &rarr;</a>
+            </div>
+          </div>
+
+          <div class="pillar-card" style="border-left-color: var(--gov-blue-dark);">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px;">
+              <span class="badge badge-primary">COH(M) 8</span>
+              <span class="badge badge-info">Kharif &amp; Rabi</span>
+            </div>
+            <h3 style="margin-top: 6px; font-size: 1.15rem; color: var(--gov-blue-dark);">COH(M) 8 Hybrid Maize</h3>
+            <p style="font-size: 0.875rem; color: #475569; margin: 8px 0; line-height: 1.5;">
+              High yielding single cross hybrid resistant to Turcicum Leaf Blight and moisture stress.
+            </p>
+            <div style="background: #f1f5f9; padding: 8px 12px; border-radius: 4px; font-size: 0.8125rem; margin-top: 10px;">
+              <strong>Yield Potential:</strong> 74.2 q/ha | <strong>Maturity:</strong> 95 days
+            </div>
+            <div style="margin-top: 12px;">
+              <a href="varieties.html" class="btn btn-sm btn-secondary" style="width: 100%; text-align: center;">View in Database &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 24px;">
+          <a href="varieties.html" class="btn btn-primary">Browse Complete Variety Database &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLABORATING ICAR CENTRES & SAUs (INTERACTIVE GIS MAP) -->
+    <section class="icar-centres-section" aria-labelledby="icar-centres-heading">
+      <div class="content-container">
+        
+        <div class="section-header text-center" style="margin-bottom: 24px;">
+          <h2 id="icar-centres-heading" class="section-title">🌿 Collaborating ICAR Centres &amp; SAUs</h2>
+          <p class="section-subtitle">
+            Pan-India Network of National Agricultural Research System (NARS) Institutions, Lead PIs &amp; Crop Breeding Facilities.
+          </p>
+        </div>
+
+        <!-- Filter & Search Toolbar -->
+        <div class="map-filter-bar">
+          <div class="map-filter-pills" role="toolbar" aria-label="Filter centres by crop component">
+            <button class="map-pill active" data-filter="all" onclick="filterMapComponent('all', this)">🌟 All Components</button>
+            <button class="map-pill" data-filter="maize" onclick="filterMapComponent('maize', this)">🌽 Maize &amp; DH Facilities</button>
+            <button class="map-pill" data-filter="pulses" onclick="filterMapComponent('pulses', this)">🫘 Pulses (Chickpea, Lentil...)</button>
+            <button class="map-pill" data-filter="oilseeds" onclick="filterMapComponent('oilseeds', this)">🌻 Oilseeds (Mustard, Soybean...)</button>
+            <button class="map-pill" data-filter="horticulture" onclick="filterMapComponent('horticulture', this)">🥦 Vegetables &amp; Fruits</button>
+            <button class="map-pill" data-filter="lead" onclick="filterMapComponent('lead', this)">⭐ Lead PIs Only</button>
+          </div>
+          <div class="map-search-wrap">
+            <label for="map-state-select" class="visually-hidden">Filter by State</label>
+            <select id="map-state-select" class="map-state-select" aria-label="Select State to highlight on map">
+              <option value="">-- Jump to State / UT --</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Map & Info Panel Grid -->
+        <div class="icar-map-grid">
+          <div class="mapwrap" id="wrap">
+            <svg id="map" role="group" aria-label="Interactive Map of India showing collaborating ICAR centres"></svg>
+            <div class="tip" id="tip"></div>
+            <div class="card" id="card" role="dialog" aria-label="Centre details"></div>
+          </div>
+          
+          <div class="map-info-panel">
+            <p>
+              Hover over any state on the map to highlight its research hubs. Click on any pulsing location pin to inspect the Principal Investigators, component mandates, seed facilities, and official institute portals.
+            </p>
+            
+            <div class="icar-stats-grid">
+              <div class="icar-stat-card">
+                <b id="nS">0</b>
+                <span>States &amp; UTs</span>
+              </div>
+              <div class="icar-stat-card">
+                <b id="nC">0</b>
+                <span>ICAR Centres</span>
+              </div>
+              <div class="icar-stat-card">
+                <b id="nK">0</b>
+                <span>Components</span>
+              </div>
+            </div>
+
+            <div class="map-legend-box">
+              <strong style="color: var(--gov-blue-dark); font-size: 0.9rem;">Map Legend &amp; Identifiers:</strong>
+              <div class="legend-item">
+                <span class="legend-badge" style="background: #d97706; border: 2px solid #fff;"></span>
+                <span><strong>★ Gold Pin / Lead PI:</strong> Nodal Lead Institution for specific Crop Component</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-badge" style="background: #f97316;"></span>
+                <span><strong>📍 Orange Pin:</strong> Collaborating Regional Station / SAU Research Station</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-badge" style="background: #003366;"></span>
+                <span><strong>🗺️ Dark Blue Highlight:</strong> Selected State / UT Territory</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FARMER ADVISORY & GENUINE SEED VERIFICATION -->
+    <section class="content-section" aria-labelledby="farmer-heading">
+      <div class="content-container">
+        <div class="section-header">
+          <h2 id="farmer-heading" class="section-title" data-i18n="farmerTitle">Farmer Advisory & Quality Assurance</h2>
+          <p class="section-subtitle" data-i18n="farmerSub">
+            Essential guidelines for authentic seed verification, certification tags, and grievance redressal.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card" style="border-left-color: #0284c7;">
+            <div class="pillar-icon">🏷️</div>
+            <h3>Verify Seed Certification Tag</h3>
+            <p><strong>Blue Tag:</strong> Certified Seed (प्रमाणित बीज)<br>
+               <strong>White Tag:</strong> Foundation Seed (आधार बीज)<br>
+               Always check for the official Government Lot Number and date of validity before purchase.</p>
+          </div>
+          <div class="pillar-card" style="border-left-color: var(--agri-green);">
+            <div class="pillar-icon">📱</div>
+            <h3>SATHI Portal QR Verification</h3>
+            <p>Scan the digital QR code on certified seed packages to verify authenticity directly from the national seed traceability database.</p>
+          </div>
+          <div class="pillar-card" style="border-left-color: var(--saffron);">
+            <div class="pillar-icon">📞</div>
+            <h3>Toll-Free Kisan Helpline</h3>
+            <p>Direct agricultural assistance and seed availability inquiries:<br>
+               <strong>1800-180-1551</strong> (Kisan Call Centre, 6:00 AM - 10:00 PM all 7 days).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVIDENCE-BASED FARMER SUCCESS STORIES -->
+    <section class="content-section" style="background-color: #f8fafc; border-top: 1px solid var(--border-color);" aria-labelledby="success-heading">
+      <div class="content-container">
+        <div class="section-header">
+          <h2 id="success-heading" class="section-title">Verified Field Success Stories</h2>
+          <p class="section-subtitle">Real-world productivity enhancements achieved by farmers adopting ICAR high-yielding seeds.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <span class="badge badge-success mb-2">Wheat (DBW 187)</span>
+            <h3>Sardar Baldev Singh</h3>
+            <small class="text-muted mb-2">District: Sangrur, Punjab</small>
+            <p><em>"The replacement of traditional seeds with ICAR certified DBW 187 recorded an average yield of 62.8 q/ha with zero yellow rust damage."</em></p>
+          </div>
+          <div class="pillar-card">
+            <span class="badge badge-biofortified mb-2">Biofortified Ragi (CFMV 1)</span>
+            <h3>Smt. Shanti Devi & Mahila Kisan Group</h3>
+            <small class="text-muted mb-2">District: Ganjam, Odisha</small>
+            <p><em>"Harvested 27 q/ha under rainfed condition. Quality seed production distributed genuine seeds to 420 adjoining tribal farming families."</em></p>
+          </div>
+          <div class="pillar-card">
+            <span class="badge badge-primary mb-2">Chickpea (Pusa 1021)</span>
+            <h3>Shri Rameshwar Patidar</h3>
+            <small class="text-muted mb-2">District: Ujjain, Madhya Pradesh</small>
+            <p><em>"Achieved 22.4 q/ha with only two irrigations in drought-prone soil where earlier varieties failed."</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SEARCH OVERLAY MODAL (KEYBOARD ACCESSIBLE) -->
+  <div id="modal-site-search" class="portal-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="search-modal-heading">
+    <div class="portal-modal-card modal-lg">
+      <div class="modal-header">
+        <h3 id="search-modal-heading" class="modal-title">Search ICAR Seed Mission Portal (पोर्टल खोज)</h3>
+        <button id="btn-search-close" class="modal-close" aria-label="Close search window">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group mb-3">
+          <label for="site-search-input" class="form-label">Enter search keyword (खोज शब्द दर्ज करें):</label>
+          <input type="search" id="site-search-input" class="form-control" placeholder="e.g. Wheat varieties, Circular 2026, Breeder seed, IARI...">
+        </div>
+        <div id="site-search-results" class="search-results-container" aria-live="polite">
+          <p class="text-muted text-center py-3">Type at least 2 characters to search across varieties, publications, and notices...</p>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" onclick="document.getElementById('modal-site-search').classList.remove('active')">Close (बंद करें)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMPREHENSIVE GOVERNMENT FOOTER -->
+  <footer class="portal-footer main-footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-grid footer-container">
+        <!-- Col 1: Portal Mission -->
+        <div class="footer-col footer-col-mission">
+          <div class="footer-brand">
+            <img src="assets/icons/emblem.svg" alt="Emblem of India" width="40" height="48" style="filter: brightness(0) invert(1);">
+            <div>
+              <span class="footer-brand-title" data-i18n="portalTitle">National Mission on High Yielding Seeds</span>
+              <span class="footer-brand-sub" data-i18n="icarTitle">Indian Council of Agricultural Research (ICAR)</span>
+            </div>
+          </div>
+          <p class="footer-desc" data-i18n="footerMissionDesc">
+            Apex portal for national release notifications, breeder seed allocation, climate-resilient cultivar database, and farmer advisory in compliance with GIGW 3.0 and CERT-In security standards.
+          </p>
+        </div>
+
+        <!-- Col 2: Government Website Policies (GIGW Mandatory) -->
+        <div class="footer-col footer-col-policies">
+          <h4 data-i18n="footerPolicies">Government Website Policies</h4>
+          <ul class="footer-links">
+            <li><a href="policies.html#accessibility">Accessibility Statement</a></li>
+            <li><a href="policies.html#copyright">Copyright Policy</a></li>
+            <li><a href="policies.html#privacy">Privacy Policy</a></li>
+            <li><a href="policies.html#hyperlink">Hyperlinking Policy</a></li>
+            <li><a href="policies.html#terms">Terms of Use</a></li>
+            <li><a href="policies.html#archival">Content Archival Policy (CAP)</a></li>
+            <li><a href="policies.html#review">Content Review Policy (CRP)</a></li>
+            <li><a href="policies.html#security">Security Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Portals & Discoverability -->
+        <div class="footer-col">
+          <h4 data-i18n="footerQuickLinks">Important Links</h4>
+          <ul class="footer-links">
+            <li><a href="https://icar.org.in" target="_blank" rel="noopener noreferrer">ICAR Apex Portal</a></li>
+            <li><a href="https://agricoop.nic.in" target="_blank" rel="noopener noreferrer">Ministry of Agriculture & Farmers Welfare</a></li>
+            <li><a href="https://seednet.gov.in" target="_blank" rel="noopener noreferrer">SeedNet India Portal</a></li>
+            <li><a href="https://sathi.cagri.gov.in" target="_blank" rel="noopener noreferrer">SATHI Seed Traceability Portal</a></li>
+            <li><a href="sitemap.html">Portal HTML Sitemap</a></li>
+            <li><a href="grievance.html">Citizen Grievance Redressal</a></li>
+            <li><a href="admin-portal/login.html">CMS Workflow Administration</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact & Nodal -->
+        <div class="footer-col">
+          <h4 data-i18n="footerContact">Contact & Nodal Information</h4>
+          <p style="color: #cbd5e1; font-size: 0.85rem; line-height: 1.6;">
+            <strong>Nodal Officer:</strong><br>
+            <span class="dynamic-nodal-officer">Assistant Director General (Seeds)</span><br>
+            Krishi Bhavan, Dr. Rajendra Prasad Road,<br>
+            New Delhi - 110 001, India.<br><br>
+            <strong>Helpline:</strong> <span class="dynamic-helpline">1800-180-1551 (Kisan Call Centre)</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar with Last Updated and Compliance -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <div class="footer-meta-text">
+          <span data-i18n="copyrightNotice">Content on this website is published and managed by the Indian Council of Agricultural Research, Government of India.</span><br>
+          <span data-i18n="lastUpdatedText">Page Last Updated:</span> <strong class="dynamic-last-updated">17 September 2026</strong>
+        </div>
+        <div class="footer-compliance-tag" data-i18n="designedForGIGW">
+          Designed strictly in compliance with GIGW 3.0 & CERT-In Guidelines
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/accessibility.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+  <script src="assets/js/forms.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/ai-nav-bot.js"></script>
+  <script src="laravel-app/public/assets/js/icar-gis-map.js"></script>
+
+</body>
+</html>
+

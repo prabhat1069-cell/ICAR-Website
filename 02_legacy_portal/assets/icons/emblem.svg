@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" width="50" height="60" role="img" aria-label="Emblem of Government of India - State Emblem of India">
+  <title>State Emblem of India</title>
+  <desc>Stylized official Ashoka Lion Capital representation for Government of India portal</desc>
+  <g fill="#003366" stroke="#002244" stroke-width="0.5">
+    <!-- Abacus Base -->
+    <rect x="20" y="96" width="60" height="8" rx="1" fill="#003366"/>
+    <rect x="15" y="104" width="70" height="6" rx="1" fill="#002244"/>
+    <!-- Ashoka Chakra Base Center -->
+    <circle cx="50" cy="100" r="4" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="50" cy="100" r="1" fill="#ffffff"/>
+    <!-- Center Lion -->
+    <path d="M42,32 C42,20 58,20 58,32 C58,38 56,44 56,48 C60,50 63,55 63,62 C63,70 58,74 58,78 C58,84 62,88 62,94 L38,94 C38,88 42,84 42,78 C42,74 37,70 37,62 C37,55 40,50 44,48 C44,44 42,38 42,32 Z"/>
+    <!-- Left Lion Profile -->
+    <path d="M26,38 C22,44 24,54 28,58 C32,62 36,66 36,74 L32,84 L38,88 L38,72 C34,68 30,62 30,56 C30,50 33,46 36,44 Z"/>
+    <!-- Right Lion Profile -->
+    <path d="M74,38 C78,44 76,54 72,58 C68,62 64,66 64,74 L68,84 L62,88 L62,72 C66,68 70,62 70,56 C70,50 67,46 64,44 Z"/>
+    <!-- Crown / Mane Detailing -->
+    <circle cx="50" cy="24" r="5" fill="#002244"/>
+    <path d="M46,38 Q50,42 54,38" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+    <path d="M45,46 Q50,50 55,46" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+    <path d="M44,56 Q50,60 56,56" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  </g>
+  <text x="50" y="117" font-family="'Times New Roman', serif" font-size="8" font-weight="bold" text-anchor="middle" fill="#002244" letter-spacing="1">सत्यमेव जयते</text>
+</svg>
